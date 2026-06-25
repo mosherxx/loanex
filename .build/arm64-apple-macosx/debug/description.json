@@ -1,0 +1,1089 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.xctest/Contents/MacOS/LoanexPackageTests",
+      "packagePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto",
+      "productName" : "LoanexPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.LoanCalculatorCore-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/sources",
+      "importPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorCore/LoanCalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "LoanCalculatorCore",
+      "moduleOutputPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCore.swiftmodule",
+      "objects" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/include/LoanCalculatorCore-Swift.h",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "https_csaba504_github_io_hitel_torleszto"
+      ],
+      "outputFileMapPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCore.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorCore/LoanCalculator.swift"
+      ],
+      "tempsPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.LoanCalculatorCoreTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/sources",
+      "importPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Tests/LoanCalculatorCoreTests/LoanCalculatorCoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "LoanCalculatorCoreTests",
+      "moduleOutputPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCoreTests.swiftmodule",
+      "objects" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/LoanCalculatorCoreTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "https_csaba504_github_io_hitel_torleszto"
+      ],
+      "outputFileMapPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/LoanCalculatorCoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCoreTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Tests/LoanCalculatorCoreTests/LoanCalculatorCoreTests.swift"
+      ],
+      "tempsPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.LoanCalculatorValidation-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/sources",
+      "importPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorValidation/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "LoanCalculatorValidation",
+      "moduleOutputPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorValidation.swiftmodule",
+      "objects" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "LoanCalculatorValidation_main",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "https_csaba504_github_io_hitel_torleszto"
+      ],
+      "outputFileMapPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorValidation.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorValidation/main.swift"
+      ],
+      "tempsPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.LoanexApp-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/sources",
+      "importPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/LoanexApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "LoanexApp",
+      "moduleOutputPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanexApp.swiftmodule",
+      "objects" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.swift.o",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "LoanexApp_main",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "https_csaba504_github_io_hitel_torleszto"
+      ],
+      "outputFileMapPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanexApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/ContentView.swift",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/LoanexApp.swift"
+      ],
+      "tempsPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.LoanexPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/sources",
+      "importPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanCalculatorCoreTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "LoanexPackageTests",
+      "moduleOutputPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanexPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/include/LoanexPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "https_csaba504_github_io_hitel_torleszto"
+      ],
+      "outputFileMapPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules/LoanexPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "LoanCalculatorCore" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LoanCalculatorCore",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-c",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorCore/LoanCalculator.swift",
+      "-I",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/include/LoanCalculatorCore-Swift.h",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "LoanCalculatorCoreTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LoanCalculatorCoreTests",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-c",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Tests/LoanCalculatorCoreTests/LoanCalculatorCoreTests.swift",
+      "-I",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "LoanCalculatorValidation" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LoanCalculatorValidation",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-c",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorValidation/main.swift",
+      "-I",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "LoanCalculatorValidation_main",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "LoanexApp" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LoanexApp",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-c",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/ContentView.swift",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/LoanexApp.swift",
+      "-I",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "LoanexApp_main",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "LoanexPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LoanexPackageTests",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-c",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/include/LoanexPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "https_csaba504_github_io_hitel_torleszto",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "LoanCalculatorCore" : [
+
+    ],
+    "LoanCalculatorCoreTests" : [
+      "LoanCalculatorCore"
+    ],
+    "LoanCalculatorValidation" : [
+      "LoanCalculatorCore"
+    ],
+    "LoanexApp" : [
+      "LoanCalculatorCore"
+    ],
+    "LoanexPackageTests" : [
+      "LoanCalculatorCoreTests",
+      "LoanCalculatorCore"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorCore/LoanCalculator.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/sources"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Tests/LoanCalculatorCoreTests/LoanCalculatorCoreTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/sources"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation-entitlement.plist"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorValidation/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/sources"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorValidation.product/Objects.LinkFileList"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp-entitlement.plist"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/LoanexApp.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/sources"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.product/Objects.LinkFileList"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/sources"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCoreTests.build/LoanCalculatorCoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.build/runner.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "" : {
+    "const-values" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary.swiftconstvalues",
+    "dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary.d",
+    "diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary.dia",
+    "emit-module-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary-emit-module.dia",
+    "pch" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp-primary.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/ContentView.swift" : {
+    "index-unit-output-path" : "/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/LoanexApp.swift" : {
+    "index-unit-output-path" : "/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp.o",
+    "llvm-bc" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp.bc",
+    "object" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/LoanexApp.o"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanexApp.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

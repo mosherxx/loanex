@@ -1,0 +1,16 @@
+{
+  "" : {
+    "const-values" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary.d",
+    "diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary.dia",
+    "emit-module-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary-emit-module.dia",
+    "pch" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculatorCore-primary.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorCore/LoanCalculator.swift" : {
+    "index-unit-output-path" : "/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculator.o",
+    "llvm-bc" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculator.bc",
+    "object" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-Loanex-Release/Build/Intermediates.noindex/Loanex.build/Release-iphonesimulator/LoanCalculatorCore.build/Objects-normal/arm64/LoanCalculator.o"
+  }
+}

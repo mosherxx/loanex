@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/master.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanPlanApp/ContentView.swift": {
+    "dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/ContentView.d",
+    "object": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/ContentView.dia"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanPlanApp/LoanPlanApp.swift": {
+    "dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/LoanPlanApp.d",
+    "object": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/LoanPlanApp.swift.o",
+    "swiftmodule": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/LoanPlanApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/LoanPlanApp.swiftdeps",
+    "diagnostics": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlanApp.build/LoanPlanApp.dia"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.build/master.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.build/runner.d",
+    "object": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanPlannerPackageTests.build/runner.dia"
+  }
+}

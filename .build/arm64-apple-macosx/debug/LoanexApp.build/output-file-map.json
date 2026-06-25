@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/master.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/ContentView.swift": {
+    "dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.d",
+    "object": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/ContentView.dia"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanexApp/LoanexApp.swift": {
+    "dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.d",
+    "object": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.swift.o",
+    "swiftmodule": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.swiftdeps",
+    "diagnostics": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanexApp.build/LoanexApp.dia"
+  }
+}

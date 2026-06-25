@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/master.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanCalculatorCore/LoanCalculator.swift": {
+    "dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.d",
+    "object": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swift.o",
+    "swiftmodule": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator~partial.swiftmodule",
+    "swift-dependencies": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.swiftdeps",
+    "diagnostics": "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/.build/arm64-apple-macosx/debug/LoanCalculatorCore.build/LoanCalculator.dia"
+  }
+}

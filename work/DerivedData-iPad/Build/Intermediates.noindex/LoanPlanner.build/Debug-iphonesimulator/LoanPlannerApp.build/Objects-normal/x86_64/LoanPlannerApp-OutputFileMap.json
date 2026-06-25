@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp-primary.dia",
+    "emit-module-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp-primary-emit-module.dia",
+    "pch" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp-primary.swiftdeps"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanPlannerApp/ContentView.swift" : {
+    "const-values" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/Sources/LoanPlannerApp/LoanPlannerApp.swift" : {
+    "const-values" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.swiftconstvalues",
+    "dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.d",
+    "diagnostics" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.dia",
+    "index-unit-output-path" : "/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.o",
+    "llvm-bc" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.bc",
+    "object" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.o",
+    "swift-dependencies" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp.swiftdeps",
+    "swiftmodule" : "/Users/makovacs/Documents/Codex/2026-06-20/https-csaba504-github-io-hitel-torleszto/work/DerivedData-iPad/Build/Intermediates.noindex/LoanPlanner.build/Debug-iphonesimulator/LoanPlannerApp.build/Objects-normal/x86_64/LoanPlannerApp~partial.swiftmodule"
+  }
+}
