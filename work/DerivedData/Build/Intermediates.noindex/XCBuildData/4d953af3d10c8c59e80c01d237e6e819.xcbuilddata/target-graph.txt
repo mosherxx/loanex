@@ -1,4 +1,0 @@
-Target dependency graph (2 targets)
-Target 'LoanPlannerApp' in project 'LoanPlanner'
-➜ Explicit dependency on target 'LoanCalculatorCore' in project 'LoanPlanner'
-Target 'LoanCalculatorCore' in project 'LoanPlanner' (no dependencies)
